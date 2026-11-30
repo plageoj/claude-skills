@@ -1,12 +1,9 @@
 {
   "name": "plageoj",
-  "description": "plageoj が作った Claude Code のプラグインと skill",
+  "description": "plageoj が作った、AIエージェント向けのプラグインと skill",
   "owner": {
     "name": "plageoj"
   },
-  "allowCrossMarketplaceDependenciesOn": [
-    "yomiyasu"
-  ],
   "plugins": [
     {
       "name": "presentation",
@@ -17,6 +14,11 @@
       "name": "video",
       "source": "./plugins/video",
       "description": "アプリのデモやスライドから、ナレーションと字幕付きの紹介動画を作る"
+    },
+    {
+      "name": "ai-do",
+      "source": "./plugins/ai-do",
+      "description": "AI道の四徳（礼・知・分・尽）にもとづき、AIとの協働での判断を問答で振り返り、AI活用の研修資料をAI道を軸に作り替える"
     }
   ]
 }

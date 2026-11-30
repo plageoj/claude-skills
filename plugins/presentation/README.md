@@ -1,6 +1,6 @@
 # presentation
 
-ぺんた（@plageoj）のプレゼンテーションスタイルでスライドを扱う Claude Code の skill です。
+ぺんた（@plageoj）のプレゼンテーションスタイルでスライドを扱う skill です。
 
 | skill | 内容 |
 |:--|:--|
@@ -38,37 +38,45 @@
 この記事（docs/design.md）を、ぺんたスタイルで 5 分の LT のスライドにして。聴衆はエンジニアです。
 ```
 
-「ぺんたスタイルで」とスタイルを名指ししたときだけ使われます。名指ししない「スライドにして」は、Claude のスライドデッキ機能などに任されます。出力は Marp だけです。
+「ぺんたスタイルで」とスタイルを名指ししたときだけ使われます。名指ししない「スライドにして」は、エージェントのスライド作成機能やほかの skill に任されます。出力は Marp だけです。
 
 作り直したスライドは、video プラグインの intro-video でそのまま動画にできます。
 
 ## インストール
 
-文言の推敲に [yomiyasu](https://github.com/nanaism/yomiyasu) プラグインを使います。presentation プラグインの依存として自動で入りますが、先に yomiyasu のマーケットプレイスを登録しておく必要があります。
-
-```
-/plugin marketplace add nanaism/yomiyasu
-```
+文言の推敲に使う [yomiyasu](https://github.com/nanaism/yomiyasu)（nanaism、MIT ライセンス）を `skills/yomiyasu/` に同梱しています。別に入れる必要はありません。ライセンスは `skills/yomiyasu/LICENSE`、取り込んだ版は `skills/yomiyasu/.vendored-from` にあります。
 
 ### プラグインとして入れる
 
-Claude Code で次を実行します。
+このリポジトリをマーケットプレイスとして登録してから、プラグインを入れます。たとえば次のように実行します。
+
+Claude Code の場合:
 
 ```
 /plugin marketplace add plageoj/claude-skills
 /plugin install presentation@plageoj
 ```
 
+Codex の場合:
+
+```
+codex plugin marketplace add plageoj/claude-skills
+codex plugin add presentation@plageoj
+```
+
 ### skill だけを入れる
+
+skill のフォルダを、エージェントが skill を読み込む場所にリンクします。たとえば Claude Code なら次のとおりです。
 
 ```
 git clone https://github.com/plageoj/claude-skills.git
 mkdir -p ~/.claude/skills
 ln -s "$PWD/claude-skills/plugins/presentation/skills/slide-review" ~/.claude/skills/slide-review
 ln -s "$PWD/claude-skills/plugins/presentation/skills/slide-create" ~/.claude/skills/slide-create
+ln -s "$PWD/claude-skills/plugins/presentation/skills/yomiyasu" ~/.claude/skills/yomiyasu
 ```
 
-slide-create は slide-review のスタイル定義と計測スクリプトを使うので、両方を入れてください。yomiyasu は自動で入らないので、[yomiyasu の README](https://github.com/nanaism/yomiyasu) に従って別に入れてください。
+slide-create は slide-review のスタイル定義と計測スクリプトを使うので、両方を入れてください。yomiyasu をすでに入れていれば、最後の行は要りません。
 
 ## 必要なもの
 
