@@ -1,13 +1,10 @@
 {
   "name": "presentation",
   "description": "ぺんた（@plageoj）のプレゼンテーションスタイルで、資料からスライドを作り、完成したスライドを評価する",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "plageoj"
   },
   "license": "MIT",
-  "repository": "https://github.com/plageoj/claude-skills",
-  "dependencies": [
-    "yomiyasu@yomiyasu"
-  ]
+  "repository": "https://github.com/plageoj/claude-skills"
 }

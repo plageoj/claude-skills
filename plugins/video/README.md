@@ -1,8 +1,8 @@
 # video
 
-ブラウザで動くアプリのデモや、プレゼンテーションのスライドを素材に、ナレーションと字幕付きの紹介動画を作る Claude Code の skill です。コンテスト応募用の数分の動画などを想定しています。
+ブラウザで動くアプリのデモや、プレゼンテーションのスライドを素材に、ナレーションと字幕付きの紹介動画を作る skill です。コンテスト応募用の数分の動画などを想定しています。
 
-skill は手順書で、コードは同梱していません。収録スクリプトや Remotion のプロジェクトは、手順に沿って Claude がその場で書きます。
+skill は手順書で、コードは同梱していません。収録スクリプトや Remotion のプロジェクトは、手順に沿ってエージェントがその場で書きます。
 
 ## 工程
 
@@ -19,28 +19,38 @@ skill は手順書で、コードは同梱していません。収録スクリ�
 
 ## インストール
 
-台本と作り直したスライドの推敲に、[yomiyasu](https://github.com/nanaism/yomiyasu) プラグインを使います。video プラグインの依存として自動で入りますが、先に yomiyasu のマーケットプレイスを登録しておく必要があります。
-
-```
-/plugin marketplace add nanaism/yomiyasu
-```
+台本と作り直したスライドの推敲に使う [yomiyasu](https://github.com/nanaism/yomiyasu)（nanaism、MIT ライセンス）を `skills/yomiyasu/` に同梱しています。別に入れる必要はありません。ライセンスは `skills/yomiyasu/LICENSE`、取り込んだ版は `skills/yomiyasu/.vendored-from` にあります。
 
 ### プラグインとして入れる
+
+このリポジトリをマーケットプレイスとして登録してから、プラグインを入れます。たとえば次のように実行します。
+
+Claude Code の場合:
 
 ```
 /plugin marketplace add plageoj/claude-skills
 /plugin install video@plageoj
 ```
 
+Codex の場合:
+
+```
+codex plugin marketplace add plageoj/claude-skills
+codex plugin add video@plageoj
+```
+
 ### skill だけを入れる
+
+skill のフォルダを、エージェントが skill を読み込む場所にリンクします。たとえば Claude Code なら次のとおりです。
 
 ```
 git clone https://github.com/plageoj/claude-skills.git
 mkdir -p ~/.claude/skills
 ln -s "$PWD/claude-skills/plugins/video/skills/intro-video" ~/.claude/skills/intro-video
+ln -s "$PWD/claude-skills/plugins/video/skills/yomiyasu" ~/.claude/skills/yomiyasu
 ```
 
-この場合、yomiyasu は自動で入らないので、[yomiyasu の README](https://github.com/nanaism/yomiyasu) に従って別に入れてください。
+yomiyasu をすでに入れていれば、最後の行は要りません。
 
 ## 必要なもの
 

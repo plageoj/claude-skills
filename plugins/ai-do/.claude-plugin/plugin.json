@@ -1,0 +1,10 @@
+{
+  "name": "ai-do",
+  "description": "AI道の四徳（礼・知・分・尽）にもとづき、AIとの協働での判断を問答で振り返り、AI活用の研修資料をAI道を軸に作り替える",
+  "version": "0.1.0",
+  "author": {
+    "name": "plageoj"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/plageoj/claude-skills"
+}
