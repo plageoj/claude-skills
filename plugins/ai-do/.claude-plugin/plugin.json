@@ -1,7 +1,7 @@
 {
   "name": "ai-do",
   "description": "AI道の四徳（礼・知・分・尽）にもとづき、AIとの協働での判断を問答で振り返り、AI活用の研修資料をAI道を軸に作り替える",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "plageoj"
   },

@@ -2,7 +2,7 @@
 
 AI道の考え方で、AIとの協働を扱う skill です。
 
-AI道は、AIとの協働を契機に、異なる知性とともに生きる人間の精神を修養する道です。中心思想の **Manage AI** は、管理・制御ではなく、AIの能力と限界を理解し、人間とAIの役割を設計し、協働の結果に人間が責任を持つことを指します。特定のモデルやサービスの使い方ではなく、それらが入れ替わっても残る判断と姿勢を扱います。
+AI道は、AIとの協働を契機に、自分と異なる力を持つ人やAIとともに生きる人間の精神を修養する道です。何をどこまで任せ、何を確かめ、結果に誰が責任を持つかを判断する場面で、礼・知・分・尽の四徳を磨きます。特定のモデルやサービスの使い方ではなく、それらが入れ替わっても残る判断と姿勢を扱います。
 
 | skill | 内容 |
 |:--|:--|
@@ -94,14 +94,14 @@ ai-do-practice と ai-do-remake は、ai-do の `references/principal.md` を使
 
 ## AI道の定義を変える
 
-思想・四徳・対象ごとの題材・守るべき一線は [`skills/ai-do/references/principal.md`](skills/ai-do/references/principal.md) にまとめています。定義はこのファイルに集約しています。principal はAI道の精神的な基準だけを扱い、問答の進め方や焼き直しの具体的な基準は、それぞれの `SKILL.md` に書いています。
+思想・四徳・適用にあたっての留意点・守るべき一線は [`skills/ai-do/references/principal.md`](skills/ai-do/references/principal.md) にまとめています。定義はこのファイルに集約しています。principal はAI道の精神的な基準だけを扱い、問答の進め方や焼き直しの具体的な基準は、それぞれの `SKILL.md` に書いています。
 
 ## 構成
 
 ```
 skills/ai-do/
 ├── SKILL.md                 principal を読み込む
-└── references/principal.md  AI道の定義（思想・四徳・対象と題材・尊厳と自律性）
+└── references/principal.md  AI道の定義（思想・四徳・適用にあたっての留意点・尊厳と自律性）
 skills/ai-do-practice/
 └── SKILL.md                 問答の進め方
 skills/ai-do-remake/
